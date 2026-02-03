@@ -1,0 +1,8 @@
+{
+  "name": "cozy-coloring-studio",
+  "version": "1.0.0",
+  "description": "A relaxing coloring app with AI color suggestions",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.52.0"
+  }
+}
